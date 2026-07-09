@@ -204,7 +204,7 @@ This project is released under the MIT License.
 ## Authors
 
 Pravallika Matha GitHub: https://github.com/PravallikaMatha
-Poladasu Tanmai Manjula: https://github.com/Tanmai1808
+
 
 Poladasu Tanmai Manjula GitHub: https://github.com/Tanmai1808
 
